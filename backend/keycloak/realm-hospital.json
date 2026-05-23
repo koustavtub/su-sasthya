@@ -1,0 +1,573 @@
+{
+  "realm": "hospital",
+  "enabled": true,
+  "roles": {
+    "realm": [
+      {
+        "name": "super_admin"
+      },
+      {
+        "name": "security_admin"
+      },
+      {
+        "name": "hospital_admin"
+      },
+      {
+        "name": "facility_admin"
+      },
+      {
+        "name": "department_admin"
+      },
+      {
+        "name": "doctor"
+      },
+      {
+        "name": "resident_doctor"
+      },
+      {
+        "name": "nurse"
+      },
+      {
+        "name": "lab_tech"
+      },
+      {
+        "name": "radiology_tech"
+      },
+      {
+        "name": "pharmacist"
+      },
+      {
+        "name": "ot_manager"
+      },
+      {
+        "name": "anesthetist"
+      },
+      {
+        "name": "receptionist"
+      },
+      {
+        "name": "billing_staff"
+      },
+      {
+        "name": "claims_staff"
+      },
+      {
+        "name": "medical_records_staff"
+      },
+      {
+        "name": "front_desk_registrar"
+      },
+      {
+        "name": "attendance_manager"
+      },
+      {
+        "name": "inventory_manager"
+      },
+      {
+        "name": "compliance_auditor"
+      },
+      {
+        "name": "it_support"
+      },
+      {
+        "name": "patient_portal_user"
+      },
+      {
+        "name": "integration_service"
+      },
+      {
+        "name": "break_glass_user"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "hospital-web",
+      "name": "Hospital Web App",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "redirectUris": [
+        "http://localhost:3000/*",
+        "http://127.0.0.1:3000/*"
+      ],
+      "webOrigins": [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "+"
+      ],
+      "protocol": "openid-connect",
+      "attributes": {
+        "post.logout.redirect.uris": "http://localhost:3000/login"
+      }
+    },
+    {
+      "clientId": "hospital-api",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "redirectUris": [
+        "*"
+      ],
+      "webOrigins": [
+        "*"
+      ],
+      "protocol": "openid-connect"
+    }
+  ],
+  "users": [
+    {
+      "username": "super_admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Super Admin",
+      "lastName": "User",
+      "email": "super_admin@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "super_admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "super_admin"
+      ]
+    },
+    {
+      "username": "security_admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Security Admin",
+      "lastName": "User",
+      "email": "security_admin@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "security_admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "security_admin"
+      ]
+    },
+    {
+      "username": "hospital_admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Hospital Admin",
+      "lastName": "User",
+      "email": "hospital_admin@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "hospital_admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "hospital_admin"
+      ]
+    },
+    {
+      "username": "facility_admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Facility Admin",
+      "lastName": "User",
+      "email": "facility_admin@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "facility_admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "facility_admin"
+      ]
+    },
+    {
+      "username": "department_admin",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Department Admin",
+      "lastName": "User",
+      "email": "department_admin@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "department_admin",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "department_admin"
+      ]
+    },
+    {
+      "username": "doctor",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Doctor",
+      "lastName": "User",
+      "email": "doctor@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "doctor",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "doctor"
+      ]
+    },
+    {
+      "username": "resident_doctor",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Resident Doctor",
+      "lastName": "User",
+      "email": "resident_doctor@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "resident_doctor",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "resident_doctor"
+      ]
+    },
+    {
+      "username": "nurse",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Nurse",
+      "lastName": "User",
+      "email": "nurse@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "nurse",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "nurse"
+      ]
+    },
+    {
+      "username": "lab_tech",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Lab Tech",
+      "lastName": "User",
+      "email": "lab_tech@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "lab_tech",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "lab_tech"
+      ]
+    },
+    {
+      "username": "radiology_tech",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Radiology Tech",
+      "lastName": "User",
+      "email": "radiology_tech@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "radiology_tech",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "radiology_tech"
+      ]
+    },
+    {
+      "username": "pharmacist",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Pharmacist",
+      "lastName": "User",
+      "email": "pharmacist@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "pharmacist",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "pharmacist"
+      ]
+    },
+    {
+      "username": "ot_manager",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Ot Manager",
+      "lastName": "User",
+      "email": "ot_manager@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "ot_manager",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "ot_manager"
+      ]
+    },
+    {
+      "username": "anesthetist",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Anesthetist",
+      "lastName": "User",
+      "email": "anesthetist@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "anesthetist",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "anesthetist"
+      ]
+    },
+    {
+      "username": "receptionist",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Receptionist",
+      "lastName": "User",
+      "email": "receptionist@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "receptionist",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "receptionist"
+      ]
+    },
+    {
+      "username": "billing_staff",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Billing Staff",
+      "lastName": "User",
+      "email": "billing_staff@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "billing_staff",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "billing_staff"
+      ]
+    },
+    {
+      "username": "claims_staff",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Claims Staff",
+      "lastName": "User",
+      "email": "claims_staff@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "claims_staff",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "claims_staff"
+      ]
+    },
+    {
+      "username": "medical_records_staff",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Medical Records Staff",
+      "lastName": "User",
+      "email": "medical_records_staff@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "medical_records_staff",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "medical_records_staff"
+      ]
+    },
+    {
+      "username": "front_desk_registrar",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Front Desk Registrar",
+      "lastName": "User",
+      "email": "front_desk_registrar@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "front_desk_registrar",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "front_desk_registrar"
+      ]
+    },
+    {
+      "username": "attendance_manager",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Attendance Manager",
+      "lastName": "User",
+      "email": "attendance_manager@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "attendance_manager",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "attendance_manager"
+      ]
+    },
+    {
+      "username": "inventory_manager",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Inventory Manager",
+      "lastName": "User",
+      "email": "inventory_manager@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "inventory_manager",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "inventory_manager"
+      ]
+    },
+    {
+      "username": "compliance_auditor",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Compliance Auditor",
+      "lastName": "User",
+      "email": "compliance_auditor@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "compliance_auditor",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "compliance_auditor"
+      ]
+    },
+    {
+      "username": "it_support",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "It Support",
+      "lastName": "User",
+      "email": "it_support@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "it_support",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "it_support"
+      ]
+    },
+    {
+      "username": "patient_portal_user",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Patient Portal User",
+      "lastName": "User",
+      "email": "patient_portal_user@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "patient_portal_user",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "patient_portal_user"
+      ]
+    },
+    {
+      "username": "integration_service",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Integration Service",
+      "lastName": "User",
+      "email": "integration_service@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "integration_service",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "integration_service"
+      ]
+    },
+    {
+      "username": "break_glass_user",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Break Glass User",
+      "lastName": "User",
+      "email": "break_glass_user@localhost",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "break_glass_user",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "break_glass_user"
+      ]
+    }
+  ]
+}
